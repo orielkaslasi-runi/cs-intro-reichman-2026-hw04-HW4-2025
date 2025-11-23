@@ -15,7 +15,7 @@ public class ArrCharOps {
         System.out.println(subArray(arr2, 2, 9));
         System.out.println(compareTo("abcd", "abcd"));
         System.out.println(compareTo("abc", "abcd"));
-        System.out.println(compareTo("abw", "abcd"));
+        System.out.println(compareTo("abw", "abcd")); //checking
         System.out.println(compareTo("Abcd", "a"));
         System.out.println(compareTo("apple", "banana"));
         System.out.println(compareTo("apple", "applepie"));
@@ -165,7 +165,7 @@ public class ArrCharOps {
         int len2 = str2.kength();
         int minLength = Math.min(len1, len2);
         
-        for (int=0; i<minLength; i++) {
+        for (int=0; i<minLength; i++) { //check
             char char1 = str1.charAt(i);
             char char2 = str2.charAt(i);
 
